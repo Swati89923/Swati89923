@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=240&section=header&text=Swati%20Kumari&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20%C2%B7%20Backend%20%C2%B7%20DSA%20%C2%B7%20Open%20Source&descAlignY=62&descSize=20" width="100%" alt="Swati Kumari"/>
+<img src="assets/banner.svg" width="100%" alt="Swati Kumari - Full Stack, Backend, DSA, Open Source"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=760&height=50&lines=%24+whoami+%E2%86%92+B.Tech+CSE+%40+Sitare+University;Java+%2B+Spring+Boot+%7C+React+%7C+Python;394%2B+LeetCode+problems+solved+%F0%9F%A7%A0;Open+source+%2B+team+projects+%F0%9F%A4%9D;Building+tech+for+impact+%F0%9F%9A%80" alt="Typing SVG"/>
