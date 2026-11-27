@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=240&section=header&text=Swati%20Kumari&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20%C2%B7%20Backend%20%C2%B7%20DSA%20%C2%B7%20Open%20Source&descAlignY=62&descSize=20" width="100%" alt="Swati Kumari"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=760&height=50&lines=%24+whoami+%E2%86%92+B.Tech+CSE+%40+Sitare+University;Java+%2B+Spring+Boot+%7C+React+%7C+Python;394%2B+LeetCode+problems+solved+%F0%9F%A7%A0;Contributing+to+OpenELIS+Global+%E2%80%94+a+real-world+LIS+%F0%9F%A9%BA;Building+tech+for+impact+%F0%9F%9A%80" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=760&height=50&lines=%24+whoami+%E2%86%92+B.Tech+CSE+%40+Sitare+University;Java+%2B+Spring+Boot+%7C+React+%7C+Python;394%2B+LeetCode+problems+solved+%F0%9F%A7%A0;Open+source+%2B+team+projects+%F0%9F%A4%9D;Building+tech+for+impact+%F0%9F%9A%80" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -16,7 +16,7 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=Swati89923&label=Profile%20Views&color=a855f7&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/Swati89923?style=flat-square&color=a855f7&logo=github)
 ![Public Repos](https://img.shields.io/badge/Public_Repos-45-a855f7?style=flat-square&logo=github)
-![Merged PRs](https://img.shields.io/badge/Merged_PRs_to_other_repos-14-2ea44f?style=flat-square&logo=git&logoColor=white)
+![Merged PRs](https://img.shields.io/badge/Merged_PRs_to_other_repos-13-2ea44f?style=flat-square&logo=git&logoColor=white)
 
 </div>
 
@@ -30,7 +30,7 @@
 
 I'm a **B.Tech Computer Science student at Sitare University** who loves turning hard problems into clean, working software. My home turf is **Data Structures & Algorithms** and **backend engineering** (Java, Spring Boot, REST APIs), and I'm growing into a **full-stack developer** with React.
 
-Lately I've been going beyond tutorials: shipping UI work in a team project and contributing to **[OpenELIS Global](https://github.com/DIGI-UW/OpenELIS-Global-2)**, an open-source Laboratory Information System used by clinical and public-health labs in 25+ countries. Real codebase, real users, real code review. 🩺
+Lately I've been going beyond tutorials: shipping UI work in a team project and making open-source contributions. Real codebases, real code review. 🤝
 
 ```java
 public class SwatiKumari implements Developer {
@@ -50,7 +50,7 @@ public class SwatiKumari implements Developer {
 | 🔭 | Working on **Spring Boot, full-stack & open source** |
 | 🌱 | Learning **React, advanced Spring Boot, GenAI/LLMs** |
 | 🏆 | **394+** LeetCode problems |
-| 🤝 | Open source: **OpenELIS Global** |
+| 🤝 | Open source & team projects |
 | 🎓 | Sitare University |
 | 📫 | swatijha1803@gmail.com |
 | ⚡ | Debugs faster with coffee ☕ |
@@ -67,21 +67,6 @@ public class SwatiKumari implements Developer {
 <tr>
 <td width="50%" valign="top">
 
-### 🩺 OpenELIS Global
-**Java · Spring · React (Carbon) · FHIR R4 · Docker**
-
-Contributing to a production **Laboratory Information System** serving labs across 25+ countries.
-
-- ✅ Merged a UI fix to `DIGI-UW/OpenELIS-Global-2`
-- 🛠️ Working on cytology / IHC **specimen-label printing** and sample-item display (issue #3537)
-- 📐 Following spec-driven development, TDD and a layered architecture
-
-[![Upstream](https://img.shields.io/badge/Upstream-DIGI--UW%2FOpenELIS--Global--2-181717?style=flat-square&logo=github)](https://github.com/DIGI-UW/OpenELIS-Global-2)
-[![My Fork](https://img.shields.io/badge/My_Fork-Swati89923-a855f7?style=flat-square&logo=github)](https://github.com/Swati89923/OpenELIS-Global-2)
-
-</td>
-<td width="50%" valign="top">
-
 ### 🎨 Team Project · `cps2026-sem5/team-08`
 **React · UI/UX · Design Systems**
 
@@ -91,10 +76,14 @@ Frontend contributor on a team project: **12 merged PRs**.
 - ✨ UI polish across all pages
 - 📝 Docs and tests alongside features
 
-<br/>
+</td>
+<td width="50%" valign="top">
 
 ### 🌱 First Contributions
 Made my first open-source PR via [`firstcontributions/first-contributions`](https://github.com/firstcontributions/first-contributions).
+
+### 🎯 Next
+Keep contributing to open source, one merged PR at a time.
 
 </td>
 </tr>
@@ -305,7 +294,7 @@ Hackathon build for SIH, with the 2026 edition in [SIH_2026](https://github.com/
 
 - 🧩 The harder the algorithm, the more I enjoy it.
 - 🛠️ I like designing clean REST APIs and readable code.
-- 🩺 I've shipped code into a lab-software system used in 25+ countries.
+- 🤝 I enjoy collaborating, code reviews and learning from other people's code.
 - ☕ Coffee + Code = my weekend formula.
 - 🔁 My motto: *"Code. Learn. Improve. Repeat."*
 
