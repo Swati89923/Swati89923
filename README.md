@@ -16,7 +16,7 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=Swati89923&label=Profile%20Views&color=a855f7&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/Swati89923?style=flat-square&color=a855f7&logo=github)
 ![Public Repos](https://img.shields.io/badge/Public_Repos-45-a855f7?style=flat-square&logo=github)
-![Merged PRs](https://img.shields.io/badge/Merged_PRs_to_other_repos-13-2ea44f?style=flat-square&logo=git&logoColor=white)
+![Merged PRs](https://img.shields.io/badge/Merged_PRs-87-2ea44f?style=flat-square&logo=git&logoColor=white)
 
 </div>
 
