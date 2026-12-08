@@ -53,7 +53,7 @@ public class SwatiKumari implements Developer {
 | 🤝 | Open source & team projects |
 | 🎓 | Sitare University |
 | 📫 | swatijha1803@gmail.com |
-| ⚡ | Debugs faster with coffee ☕ |
+| ⚡ | Debugs faster with coffee  |
 
 </td>
 </tr>
