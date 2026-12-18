@@ -28,13 +28,12 @@
 <tr>
 <td valign="top" width="62%">
 
-I'm a **B.Tech Computer Science student at Sitare University** who loves turning hard problems into clean, working software. My home turf is **Data Structures & Algorithms** and **backend engineering** (Java, Spring Boot, REST APIs), and I'm growing into a **full-stack developer** with React.
+I'm a **B.Tech 3rd year Computer Science student** who loves turning hard problems into clean, working software. My home turf is **Data Structures & Algorithms** and **backend engineering** (Java, Spring Boot, REST APIs), and I'm growing into a **full-stack developer** with React.
 
 Lately I've been going beyond tutorials: shipping UI work in a team project and making open-source contributions. Real codebases, real code review. 🤝
 
 ```java
 public class SwatiKumari implements Developer {
-    String college  = "Sitare University (B.Tech CSE)";
     String[] stack  = {"Java", "Spring Boot", "React", "Python", "MySQL"};
     String strength = "Problem solving - 394+ LeetCode solved";
     String mission  = "Build meaningful tech for impact";
