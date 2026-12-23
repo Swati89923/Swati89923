@@ -1,65 +1,58 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=190&section=header&text=Swati%20Kumari&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Backend%20Engineering%20%C2%B7%20Problem%20Solving&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Swati Kumari"/>
+<img src="assets/banner.svg" width="100%" alt="Swati Kumari - Full Stack, Backend, DSA, Open Source"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=F97316&center=true&vCenter=true&width=780&height=48&lines=B.Tech+Computer+Science+%40+Sitare+University;Java+%7C+Spring+Boot+%7C+React+%7C+Next.js+%7C+Python;445%2B+LeetCode+problems+solved;Building+scalable+software+with+clean+architecture" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=760&height=50&lines=%24+whoami+%E2%86%92+B.Tech+CSE+%40+Sitare+University;Java+%2B+Spring+Boot+%7C+React+%7C+Python;445%2B+LeetCode+problems+solved+%F0%9F%A7%A0;Open+source+%2B+team+projects+%F0%9F%A4%9D;Building+tech+for+impact+%F0%9F%9A%80" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-F97316?style=for-the-badge&logo=google-chrome&logoColor=white)](https://swati89923.github.io/Swati89923/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swati-kumari-6420a3326)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://swati89923.github.io/Swati89923/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Swati_Codex/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:su-24146@sitare.org)
-[![Resume](https://img.shields.io/badge/Resume-1F2937?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://swati89923.github.io/Swati89923/Resume.pdf)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:swatijha1803@gmail.com)
 
-![Profile Views](https://komarev.com/ghpvc/?username=Swati89923&label=Profile%20Views&color=f97316&style=flat-square)
-![Followers](https://img.shields.io/github/followers/Swati89923?style=flat-square&color=f97316&logo=github)
-
-</div>
-
----
-
-## 📈 At a Glance
-
-<div align="center">
-
-| 🔀 Merged Pull Requests | 🧱 Commits | 📦 Public Repositories | 🧠 LeetCode Solved | 🎓 CGPA |
-|:---:|:---:|:---:|:---:|:---:|
-| **174** | **791** | **26** | **445** | **7.66** |
+![Profile Views](https://komarev.com/ghpvc/?username=Swati89923&label=Profile%20Views&color=a855f7&style=flat-square)
+![Followers](https://img.shields.io/github/followers/Swati89923?style=flat-square&color=a855f7&logo=github)
+![Public Repos](https://img.shields.io/badge/Public_Repos-26-a855f7?style=flat-square&logo=github)
+![Merged PRs](https://img.shields.io/badge/Merged_PRs-174-2ea44f?style=flat-square&logo=git&logoColor=white)
 
 </div>
 
 ---
 
-## 👩‍💻 About
-
-I am a **B.Tech Computer Science student at Sitare University (with SRMU), Lucknow**, graduating in May 2027. My work centres on **full-stack development and backend engineering**, with a growing focus on **AI and machine learning** (LLMs, LangChain, LangGraph, RAG).
-
-I build scalable web applications with **Spring Boot, React.js, Next.js, Java, Python and SQL databases**, covering REST API design, secure role-based authentication, payment integration and production deployment. I also practise data structures and algorithms consistently, and work in collaborative, code-reviewed repositories.
+## 👩‍💻 About Me
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td valign="top" width="62%">
 
-```text
-Role        Software Engineer Intern (2026)
-Company     Ecoplug Energy India Pvt. Ltd.
-Education   B.Tech CSE · Sitare University
-CGPA        7.66  ·  Expected May 2027
-Focus       Full-stack · Backend · AI/ML
-Location    Lucknow, India
+I'm a **B.Tech 3rd year Computer Science student** who loves turning hard problems into clean, working software. My home turf is **Data Structures & Algorithms** and **backend engineering** (Java, Spring Boot, REST APIs), and I'm growing into a **full-stack developer** with React.
+
+Lately I've been going beyond tutorials: shipping UI work in a team project and making open-source contributions. Real codebases, real code review. 🤝
+
+```java
+public class SwatiKumari implements Developer {
+    String[] stack  = {"Java", "Spring Boot", "React", "Python", "MySQL"};
+    String strength = "Problem solving - 445+ LeetCode solved";
+    String mission  = "Build meaningful tech for impact";
+    String motto    = "Code. Learn. Improve. Repeat.";
+}
 ```
 
 </td>
-<td width="50%" valign="top">
+<td valign="top" width="38%">
 
-**Recognition**
-- 🏅 100% B.Tech CSE Scholarship, Sitare Foundation
-- 🏅 100% JEE Preparation Scholarship, Yuva Unstoppable
-- 🏅 GirlScript Summer of Code 2026 contributor
-- 🏅 LeetCode: 445 problems solved, 141 active days
+| | |
+|---|---|
+| 🔭 | Working on **Spring Boot, full-stack & open source** |
+| 🌱 | Learning **React, advanced Spring Boot, GenAI/LLMs** |
+| 🏆 | **445+** LeetCode problems |
+| 🤝 | Open source & team projects |
+| 🎓 | Sitare University |
+| 📫 | swatijha1803@gmail.com |
+| ⚡ | Debugs faster with coffee  |
 
 </td>
 </tr>
@@ -67,12 +60,33 @@ Location    Lucknow, India
 
 ---
 
-## 💼 Experience
+## 🌍 Open Source
 
-**Software Engineer Intern · Ecoplug Energy India Pvt. Ltd.** &nbsp;·&nbsp; *May 2026 – August 2026*
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Built **EV-Times**, a full-stack EV news portal using React.js, Spring Boot, Java and MySQL.
-- Developed RESTful APIs, integrated NewsAPI for live news, and delivered an admin dashboard with search and filters.
+### 🎨 Team Project · `cps2026-sem5/team-08`
+**React · UI/UX · Design Systems**
+
+Frontend contributor on a team project: **12 merged PRs**.
+
+- 🧩 Refreshed the **design system** and restyled the app shell & sign-in flow
+- ✨ UI polish across all pages
+- 📝 Docs and tests alongside features
+
+</td>
+<td width="50%" valign="top">
+
+### 🌱 First Contributions
+Made my first open-source PR via [`firstcontributions/first-contributions`](https://github.com/firstcontributions/first-contributions).
+
+### 🎯 Next
+Keep contributing to open source, one merged PR at a time.
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -82,50 +96,64 @@ Location    Lucknow, India
 <tr>
 <td width="50%" valign="top">
 
-### 💇 Glamora · Salon Booking Marketplace
-Salon software and booking marketplace with live availability, team calendar and GST invoices. Double-booking is prevented at the database level with Supabase RLS; payments via Razorpay.
+### 💬 [Feedback Exchange Platform](https://github.com/Swati89923/feedback-platform-backend)
+Backend for exchanging structured feedback on projects and ideas.
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white)
-
-[🔗 Live demo](https://glamora-salon-booking-web.vercel.app)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
-### 💬 [YouNeedThis](https://github.com/Swati89923/YouNeedThis) · Creator Feedback Platform
-Platform where creators receive structured professional feedback, with escrow-based reviewer compensation and role-based dashboards secured with Spring Security and JWT.
+### ⚡ [EV Charging Platform](https://github.com/Swati89923/EV-TIMES)
+Smart EV charging-station finder and slot-booking system.
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-[🔗 Live demo](https://youneedthis-iota.vercel.app)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ [EV-Times](https://github.com/Swati89923/EV-TIMES) · EV News Portal
-Full-stack news portal with live NewsAPI integration, REST APIs and an admin dashboard.
+### 📄 [CV Analyzer](https://github.com/Swati89923/Coco_project_cv_analyser)
+AI-powered resume analyzer that gives actionable improvement feedback.
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-[🔗 Live demo](https://evtimes.vercel.app)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-a855f7?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
-### 🗣️ [SpeekLang](https://github.com/Swati89923/Speek-interpreter-project) · Language Interpreter
-Interpreter for a custom natural-language-style programming language: lexer, recursive-descent parser, AST and execution engine.
+### 🗣️ [Speek Interpreter](https://github.com/Swati89923/Speek-interpreter-project)
+An advanced OOP mini-interpreter built from scratch.
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Compilers](https://img.shields.io/badge/Parsing_%26_AST-F97316?style=flat-square)
+![OOP](https://img.shields.io/badge/OOP-a855f7?style=flat-square)
+![Parsing](https://img.shields.io/badge/Parsing-0ea5e9?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔀 [Myers Diff Algorithm](https://github.com/Swati89923/myers-diff-algorithm)
+Implementation of the algorithm that powers `git diff`.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Algorithms](https://img.shields.io/badge/Algorithms-a855f7?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏁 [Smart India Hackathon](https://github.com/Swati89923/Smart_India_Hackathon)
+Hackathon build for SIH, with the 2026 edition in [SIH_2026](https://github.com/Swati89923/SIH_2026).
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Hackathon](https://img.shields.io/badge/Hackathon-ef4444?style=flat-square)
 
 </td>
 </tr>
@@ -133,24 +161,78 @@ Interpreter for a custom natural-language-style programming language: lexer, rec
 
 <div align="center">
 
-[![Explore all projects](https://img.shields.io/badge/Explore_all_projects_on_the_portfolio-F97316?style=for-the-badge&logo=google-chrome&logoColor=white)](https://swati89923.github.io/Swati89923/#/projects)
 [![All repositories](https://img.shields.io/badge/Browse_all_26_repositories-181717?style=for-the-badge&logo=github)](https://github.com/Swati89923?tab=repositories)
 
 </div>
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,python,c,js,ts,react,nextjs,flask,fastapi,html,css,tailwind&perline=13" alt="Languages and frameworks"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase,docker,git,github,postman,vercel,vscode,idea,eclipse,jupyter&perline=13" alt="Databases and tools"/>
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-<sub>Also: Machine Learning · Deep Learning · LLMs · LangChain · LangGraph · RAG · NumPy · Pandas · Matplotlib · Selenium · Razorpay</sub>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 </div>
+
+---
+
+## 🎯 Focus · Learning · 2026 Goals
+
+<table width="100%">
+<tr>
+<td valign="top" width="33%">
+
+### 🔥 Focus
+- ☕ Spring Boot & REST APIs
+- ⚛️ Full-stack with React
+- 🧠 Data Structures & Algorithms
+- 🌐 Open-source contributions
+
+</td>
+<td valign="top" width="33%">
+
+### 📚 Learning
+- 🍃 Advanced Spring Boot
+- ⚛️ React.js
+- 🤖 LLMs, LangChain & LangGraph
+- 🐍 Advanced Python
+- 💻 C programming
+
+</td>
+<td valign="top" width="33%">
+
+### 🌱 2026 Goals
+- 🤝 More merged open-source PRs
+- 🎯 Reach 500+ LeetCode problems
+- 🛍️ Build SaaS products
+- ✍️ Publish technical blogs
+- 💼 Crack a top software internship
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -158,12 +240,14 @@ Interpreter for a custom natural-language-style programming language: lexer, rec
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Swati89923&show_icons=true&theme=transparent&hide_border=true&title_color=F97316&icon_color=F97316&text_color=9CA3AF&count_private=true" alt="GitHub Stats" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swati89923&layout=compact&theme=transparent&hide_border=true&title_color=F97316&text_color=9CA3AF&langs_count=8" alt="Top Languages" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Swati89923&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=A855F7&text_color=FFFFFF&count_private=true" alt="GitHub Stats" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swati89923&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=FFFFFF&langs_count=8" alt="Top Languages" height="170"/>
 
-<img src="https://streak-stats.demolab.com?user=Swati89923&theme=transparent&hide_border=true&ring=F97316&fire=F97316&currStreakLabel=F97316&sideLabels=9CA3AF&currStreakNum=9CA3AF&sideNums=9CA3AF&dates=6B7280" alt="GitHub Streak" width="75%"/>
+<img src="https://streak-stats.demolab.com?user=Swati89923&theme=tokyonight&hide_border=true&background=0D1117&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="GitHub Streak" width="75%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Swati89923&bg_color=0D1117&color=F97316&line=F97316&point=FFFFFF&area=true&hide_border=true&area_color=F97316" alt="Activity Graph" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Swati89923&bg_color=0D1117&color=A855F7&line=A855F7&point=FFFFFF&area=true&hide_border=true&area_color=A855F750" alt="Activity Graph" width="100%"/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Swati89923&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies" width="100%"/>
 
 </div>
 
@@ -178,9 +262,7 @@ Interpreter for a custom natural-language-style programming language: lexer, rec
 <br/><br/>
 
 ![Solved](https://img.shields.io/badge/Problems_Solved-445-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
-![Rating](https://img.shields.io/badge/Contest_Rating-1387-F97316?style=for-the-badge&logo=leetcode&logoColor=black)
-![Contests](https://img.shields.io/badge/Contests_Attended-8-1F2937?style=for-the-badge&logo=leetcode&logoColor=white)
-![Active](https://img.shields.io/badge/Active_Days-141-1F2937?style=for-the-badge&logo=leetcode&logoColor=white)
+![Rating](https://img.shields.io/badge/Contest_Rating-1387-orange?style=for-the-badge&logo=leetcode&logoColor=black)
 
 ![Easy](https://img.shields.io/badge/Easy-253-00B8A3?style=for-the-badge)
 ![Medium](https://img.shields.io/badge/Medium-174-FFB800?style=for-the-badge)
@@ -188,7 +270,7 @@ Interpreter for a custom natural-language-style programming language: lexer, rec
 
 [![LeetCode Profile](https://img.shields.io/badge/View_LeetCode_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Swati_Codex/)
 [![NeetCode](https://img.shields.io/badge/NeetCode_Submissions-1f2937?style=for-the-badge&logo=github)](https://github.com/Swati89923/neetcode-submissions)
-[![DSA Revision](https://img.shields.io/badge/DSA_Revision-F97316?style=for-the-badge&logo=github)](https://github.com/Swati89923/DSA_Revision)
+[![DSA Revision](https://img.shields.io/badge/DSA_Revision-a855f7?style=for-the-badge&logo=github)](https://github.com/Swati89923/DSA_Revision)
 
 </div>
 
@@ -206,13 +288,13 @@ Interpreter for a custom natural-language-style programming language: lexer, rec
 
 ---
 
-## 🎯 Current Focus
+## ⚡ Fun Facts
 
-| 🔥 Focus | 📚 Learning | 🌱 Goals |
-|---|---|---|
-| Spring Boot & REST APIs | LLMs, LangChain & LangGraph | Cross 500+ LeetCode problems |
-| Full-stack with React / Next.js | Advanced Spring Boot | Build and ship SaaS products |
-| Data Structures & Algorithms | Advanced Python | Secure a software engineering internship |
+- 🧩 The harder the algorithm, the more I enjoy it.
+- 🛠️ I like designing clean REST APIs and readable code.
+- 🤝 I enjoy collaborating, code reviews and learning from other people's code.
+- ☕ Coffee + Code = my weekend formula.
+- 🔁 My motto: *"Code. Learn. Improve. Repeat."*
 
 ---
 
@@ -220,13 +302,19 @@ Interpreter for a custom natural-language-style programming language: lexer, rec
 
 <div align="center">
 
-I am open to **internships, full-stack roles and collaboration on interesting projects**.
+I'm open to **internships, open-source collaboration and interesting projects**. Reach out!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swati-kumari-6420a3326)
-[![Email](https://img.shields.io/badge/Email-Write_to_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:su-24146@sitare.org)
+[![Gmail](https://img.shields.io/badge/Gmail-Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:swatijha1803@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Swati89923)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-F97316?style=for-the-badge&logo=google-chrome&logoColor=white)](https://swati89923.github.io/Swati89923/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://swati89923.github.io/Swati89923/)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%" alt=""/>
+<br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" width="70%"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%" alt=""/>
+
+<sub>⭐ Like what you see? Drop a star · Made with ❤️ by Swati Kumari</sub>
 
 </div>
