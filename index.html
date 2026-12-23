@@ -187,7 +187,6 @@ section.sec{padding:80px 0}
 .cover.speek{background:linear-gradient(135deg,#2a1206,#7c2d0a);text-align:left;padding:46px 26px 20px;place-items:center start;font-family:'JetBrains Mono';font-size:.85rem}
 .cover.speek code{display:block;line-height:1.9;color:#fed7aa}
 .cover.speek code em{color:#fbbf24;font-style:normal}.cover.speek code u{color:#fda4af;text-decoration:none}
-.cover.lis{background:linear-gradient(135deg,#0a2a43,#0f62a8)}
 .cover.hin{background:linear-gradient(135deg,#1f1305,#9a3412)}
 .proj-body{padding:24px;display:flex;flex-direction:column;flex:1}
 .proj-body h3{font-size:1.25rem;margin-bottom:2px}
@@ -355,7 +354,7 @@ const T={ // tech -> {img|fa}
  BeautifulSoup:{fa:'fa-soup',c:'#14b8a6',fb:'fa-leaf'},Selenium:{img:dev('selenium')},Git:{img:dev('git')},GitHub:{img:dev('github')},Postman:{img:dev('postman')},
  Razorpay:{img:si('razorpay','0C2451')},Render:{img:si('render','000000')},Vercel:{img:dev('vercel')},Jupyter:{img:dev('jupyter')},
  'VS Code':{img:dev('vscode')},'IntelliJ IDEA':{img:dev('intellij')},Eclipse:{img:dev('eclipse')},Docker:{img:dev('docker')},
- 'Spring Security':{img:dev('spring')},JWT:{fa:'fa-key',c:'#f43f5e'},NewsAPI:{fa:'fa-newspaper',c:'#14b8a6'},'FHIR R4':{fa:'fa-heart-pulse',c:'#f43f5e'},
+ 'Spring Security':{img:dev('spring')},JWT:{fa:'fa-key',c:'#f43f5e'},NewsAPI:{fa:'fa-newspaper',c:'#14b8a6'},
  Compilers:{fa:'fa-gears',c:'#ff6b1a'},AST:{fa:'fa-sitemap',c:'#38bdf8'},OOP:{fa:'fa-cubes',c:'#ffb000'},Spring:{img:dev('spring')},React:{img:dev('react')},
  'Postgres RLS':{img:dev('postgresql')},NLP:{fa:'fa-language',c:'#ff6b1a'}
 };
@@ -394,12 +393,6 @@ const PROJECTS=[
   about:'SpeekLang is an interpreter for a custom programming language that reads like natural language, written from scratch in Java.',
   feats:['Lexical analysis (tokenizer)','Recursive-descent parser','Abstract Syntax Tree generation','Execution engine that walks the AST'],
   stack:['Java','Compilers','AST','OOP'],code:'https://github.com/Swati89923/Speek-interpreter-project'},
- {id:'openelis',name:'OpenELIS Global',sub:'Open-source contribution',cat:'Open Source',cover:'<div class="cover lis"><div><div class="big"><i class="fas fa-flask-vial"></i> OpenELIS</div><small>Open-source Laboratory Information System</small></div></div>',
-  short:'Contributing to an open-source LIS used by clinical and public-health labs in 25+ countries.',
-  about:'OpenELIS Global is an open-source Laboratory Information System (LIS/LIMS) for clinical and public-health labs. I contribute fixes and features to the Java/Spring backend and React (Carbon) frontend.',
-  feats:['Java/Spring backend and React with Carbon Design System','FHIR R4 native, Docker based','Merged pull requests into the main project','Part of my GSSoC 2026 open-source track'],
-  stack:['Java','Spring','React','FHIR R4','Docker'],
-  live:'https://openelis-global.org',liveLabel:'Project site',code:'https://github.com/DIGI-UW/OpenELIS-Global-2/pulls?q=is%3Apr+author%3ASwati89923+is%3Amerged',codeLabel:'My merged PRs'},
  {id:'hinglish',name:'Hinglish → English',sub:'Code-mixed text translation',cat:'AI / ML',cover:'<div class="cover hin"><div><div class="big">Hinglish → English</div><small>Roman-script code-mixed text translation</small></div></div>',
   short:'Python project for translating Roman-script, code-mixed Hinglish text into English.',
   about:'A Python project that works on translating Roman-script code-mixed Hinglish (Hindi written in English letters, mixed with English) into English.',
@@ -454,7 +447,7 @@ const ProjectCard=(p,i=0)=>`<article class="proj tilt reveal d${i%3+1}" data-cat
   <a class="open" href="#/projects/${p.id}" onclick="event.stopPropagation()">View details <i class="fas fa-arrow-right"></i></a></div></article>`;
 const Head=(eyebrow,title,sub,link)=>`<div class="sec-head reveal"><div><div class="eyebrow">${eyebrow}</div><h2>${title}</h2>${sub?`<p>${sub}</p>`:''}</div>${link?`<a class="more" href="${link[0]}">${link[1]} <i class="fas fa-arrow-right"></i></a>`:''}</div>`;
 const Stats=()=>`<div class="stats">
-  <div class="stat reveal"><b class="grad" data-count="133" id="stPR">0</b><span>Merged Pull Requests</span></div>
+  <div class="stat reveal"><b class="grad" data-count="174" id="stPR">0</b><span>Merged Pull Requests</span></div>
   <div class="stat reveal d1"><b class="grad" data-count="26" id="stRepo">0</b><span>Public Repositories</span></div>
   <div class="stat reveal d2"><b class="grad" data-count="${LC.total}" data-suffix="+">0</b><span>LeetCode Problems</span></div>
   <div class="stat reveal d3"><b class="grad" data-count="7.66" data-dec="2">0</b><span>CGPA · B.Tech CSE</span></div></div>`;
@@ -464,9 +457,9 @@ const Experience=()=>`<div class="timeline">
   <div class="tl-item glass reveal"><div class="tl-top"><h3>Software Engineer Intern</h3><span class="tl-date">May 2026 – Aug 2026</span></div>
     <div class="tl-org"><i class="fas fa-building"></i> Ecoplug Energy India Pvt. Ltd.</div>
     <ul><li>Built <b>EV-Times</b>, a full-stack EV news portal using React.js, Spring Boot, Java and MySQL.</li><li>Developed RESTful APIs, integrated NewsAPI for live news and built an admin dashboard with search and filters.</li></ul></div>
-  <div class="tl-item glass reveal d1"><div class="tl-top"><h3>Open-Source Contributor</h3><span class="tl-date">2026</span></div>
-    <div class="tl-org"><i class="fas fa-heart"></i> OpenELIS Global · GirlScript Summer of Code</div>
-    <ul><li>Contributed merged pull requests to OpenELIS Global (Java/Spring + React, FHIR R4).</li><li>Selected as a contributor for the GSSoC 2026 open-source track.</li></ul></div></div>`;
+  <div class="tl-item glass reveal d1"><div class="tl-top"><h3>Open-Source Track Contributor</h3><span class="tl-date">2026</span></div>
+    <div class="tl-org"><i class="fas fa-heart"></i> GirlScript Summer of Code</div>
+    <ul><li>Selected as a contributor for the GSSoC 2026 open-source track.</li><li>Collaborating through pull requests and code review in team repositories.</li></ul></div>`;
 const LeetBlock=()=>`<div class="glass lc reveal">
   <div class="lc-ring"><svg width="220" height="220" viewBox="0 0 200 200"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b1a"/><stop offset="1" stop-color="#ffb000"/></linearGradient></defs>
     <circle class="tr" cx="100" cy="100" r="90"/><circle class="val" id="lcRing" data-pct="${Math.min(LC.total/500,1)}" cx="100" cy="100" r="90"/></svg>
@@ -479,7 +472,7 @@ const Terminal=()=>`<div class="terminal reveal d1"><div class="tb"><i></i><i></
   <div class="ln"><span class="p">swati@portfolio:~$</span> whoami</div><div class="ln o">swati-kumari · full-stack developer</div>
   <div class="ln"><span class="p">swati@portfolio:~$</span> cat stack.txt</div><div class="ln o"><span class="hl">Java · Spring Boot · React · Next.js · Python</span></div>
   <div class="ln"><span class="p">swati@portfolio:~$</span> leetcode --solved</div><div class="ln o"><span class="hl">${LC.total}</span> problems · ${LC.easy}E / ${LC.medium}M / ${LC.hard}H</div>
-  <div class="ln"><span class="p">swati@portfolio:~$</span> git log --merged | wc -l</div><div class="ln o"><span class="hl" id="termPR">133</span> merged pull requests</div>
+  <div class="ln"><span class="p">swati@portfolio:~$</span> git log --merged | wc -l</div><div class="ln o"><span class="hl" id="termPR">174</span> merged pull requests</div>
   <div class="ln"><span class="p">swati@portfolio:~$</span> echo $STATUS</div><div class="ln o">building cool things<span class="cursor"></span></div></div></div>`;
 const CTA=()=>`<div class="cta-band reveal"><h2>Have an opportunity <span class="grad">or an idea?</span></h2><p>I'm open to internships, full-stack roles and open-source collaboration.</p><div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap"><a class="btn btn-primary" href="#/contact"><i class="fas fa-paper-plane"></i> Get in touch</a><a class="btn btn-ghost" href="Resume.pdf" download><i class="fas fa-download"></i> Download Resume</a></div></div>`;
 
@@ -499,7 +492,7 @@ const Pages={
  </div></section>
  <div class="container">${Stats()}${Marquee()}</div>
  <section class="sec"><div class="container">${Head('01 · About','Turning hard problems into <span class="grad">clean software</span>','', ['#/about','More about me'])}
-  <div class="about-grid"><div class="glass reveal"><p>I'm a <b>B.Tech Computer Science student at Sitare University (with SRMU), Lucknow</b>, with strong interests in <b>full-stack development, backend engineering, AI/ML and software development</b>.</p><p>I build scalable web apps with <b>Spring Boot, React.js, Java, Python and SQL databases</b>, from REST APIs and secure role-based auth to payments and production deployments.</p><p>I also solve DSA problems every day and contribute to open source, including <b>OpenELIS Global</b>.</p></div>${Terminal()}</div></div></section>
+  <div class="about-grid"><div class="glass reveal"><p>I'm a <b>B.Tech Computer Science student at Sitare University (with SRMU), Lucknow</b>, with strong interests in <b>full-stack development, backend engineering, AI/ML and software development</b>.</p><p>I build scalable web apps with <b>Spring Boot, React.js, Java, Python and SQL databases</b>, from REST APIs and secure role-based auth to payments and production deployments.</p><p>I also solve DSA problems every day and collaborate through pull requests and code review.</p></div>${Terminal()}</div></div></section>
  <section class="sec" style="padding-top:20px"><div class="container">${Head('02 · Projects','Things I\'ve <span class="grad">built &amp; shipped</span>','Real products with live deployments.',['#/projects','All projects'])}
   <div class="proj-grid">${FEATURED.map((id,i)=>ProjectCard(PROJECTS.find(p=>p.id===id),i)).join('')}</div></div></section>
  <section class="sec" style="padding-top:20px"><div class="container">${Head('03 · Experience','Where I\'ve <span class="grad">worked</span>','',['#/about','Full journey'])}${Experience()}</div></section>
@@ -508,7 +501,7 @@ const Pages={
 
  about:()=>`<div class="container page-top"><div style="padding-bottom:40px">
   ${Head('About','A little <span class="grad">about me</span>')}
-  <div class="about-grid"><div class="glass reveal"><p>I'm a <b>B.Tech Computer Science student at Sitare University (with SRMU), Lucknow</b>. I love turning hard problems into clean, working software and I'm growing into a well-rounded full-stack engineer.</p><p>My home turf is <b>backend engineering with Java and Spring Boot</b>, and I build user interfaces with <b>React.js and Next.js</b>. I'm also exploring <b>AI and machine learning</b>: LLMs, LangChain, LangGraph and RAG.</p><p>Outside classes I practise DSA on <b>LeetCode</b> and <b>NeetCode</b>, ship side projects, and contribute to open source such as <b>OpenELIS Global</b>.</p></div>
+  <div class="about-grid"><div class="glass reveal"><p>I'm a <b>B.Tech Computer Science student at Sitare University (with SRMU), Lucknow</b>. I love turning hard problems into clean, working software and I'm growing into a well-rounded full-stack engineer.</p><p>My home turf is <b>backend engineering with Java and Spring Boot</b>, and I build user interfaces with <b>React.js and Next.js</b>. I'm also exploring <b>AI and machine learning</b>: LLMs, LangChain, LangGraph and RAG.</p><p>Outside classes I practise DSA on <b>LeetCode</b> and <b>NeetCode</b>, ship side projects and contribute to open-source and team repositories.</p></div>
   <div class="glass reveal d1"><ul class="info-list">
    <li><i class="fas fa-graduation-cap"></i><div>Sitare University<small>B.Tech CSE · Expected May 2027</small></div></li>
    <li><i class="fas fa-briefcase"></i><div>Software Engineer Intern<small>Ecoplug Energy India Pvt. Ltd.</small></div></li>
@@ -523,8 +516,7 @@ const Pages={
    <div class="glass reveal d1"><h3 style="font-size:1.1rem;margin-bottom:18px"><i class="fas fa-trophy" style="color:var(--a2)"></i> Scholarships &amp; Awards</h3><ul class="awards">
     <li><i class="fas fa-medal"></i><div><b>100% B.Tech CSE Scholarship</b><br>Sitare Foundation · Oct 2024 – Present</div></li>
     <li><i class="fas fa-medal"></i><div><b>100% JEE Preparation Scholarship</b><br>Yuva Unstoppable, awarded on academic merit and excellence</div></li>
-    <li><i class="fas fa-medal"></i><div><b>GirlScript Summer of Code 2026</b><br>Selected as an open-source track contributor</div></li>
-    <li><i class="fas fa-medal"></i><div><b>Open Source · OpenELIS Global</b><br>Merged pull requests into a global health-lab platform</div></li></ul></div></div>
+    <li><i class="fas fa-medal"></i><div><b>GirlScript Summer of Code 2026</b><br>Selected as an open-source track contributor</div></li></ul></div></div>
   <div class="sec-head reveal" style="margin-top:60px"><div><div class="eyebrow">Fun facts</div><h2>Beyond the <span class="grad">code</span></h2></div></div>
   <div class="facts"><div class="fact reveal"><i class="fas fa-mug-hot"></i><div><b>Powered by coffee</b></div></div><div class="fact reveal d1"><i class="fas fa-puzzle-piece"></i><div><b>${LC.total}+ puzzles solved</b></div></div><div class="fact reveal d2"><i class="fas fa-code-branch"></i><div><b>Open-source enthusiast</b></div></div><div class="fact reveal d3"><i class="fas fa-book-open"></i><div><b>Always learning</b></div></div></div>
   <div style="height:60px"></div>${CTA()}</div>`,
