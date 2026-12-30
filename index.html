@@ -447,7 +447,7 @@ const ProjectCard=(p,i=0)=>`<article class="proj tilt reveal d${i%3+1}" data-cat
   <a class="open" href="#/projects/${p.id}" onclick="event.stopPropagation()">View details <i class="fas fa-arrow-right"></i></a></div></article>`;
 const Head=(eyebrow,title,sub,link)=>`<div class="sec-head reveal"><div><div class="eyebrow">${eyebrow}</div><h2>${title}</h2>${sub?`<p>${sub}</p>`:''}</div>${link?`<a class="more" href="${link[0]}">${link[1]} <i class="fas fa-arrow-right"></i></a>`:''}</div>`;
 const Stats=()=>`<div class="stats">
-  <div class="stat reveal"><b class="grad" data-count="174" id="stPR">0</b><span>Merged Pull Requests</span></div>
+  <div class="stat reveal"><b class="grad" data-count="206" id="stPR">0</b><span>Merged Pull Requests</span></div>
   <div class="stat reveal d1"><b class="grad" data-count="26" id="stRepo">0</b><span>Public Repositories</span></div>
   <div class="stat reveal d2"><b class="grad" data-count="${LC.total}" data-suffix="+">0</b><span>LeetCode Problems</span></div>
   <div class="stat reveal d3"><b class="grad" data-count="7.66" data-dec="2">0</b><span>CGPA · B.Tech CSE</span></div></div>`;
@@ -472,7 +472,7 @@ const Terminal=()=>`<div class="terminal reveal d1"><div class="tb"><i></i><i></
   <div class="ln"><span class="p">swati@portfolio:~$</span> whoami</div><div class="ln o">swati-kumari · full-stack developer</div>
   <div class="ln"><span class="p">swati@portfolio:~$</span> cat stack.txt</div><div class="ln o"><span class="hl">Java · Spring Boot · React · Next.js · Python</span></div>
   <div class="ln"><span class="p">swati@portfolio:~$</span> leetcode --solved</div><div class="ln o"><span class="hl">${LC.total}</span> problems · ${LC.easy}E / ${LC.medium}M / ${LC.hard}H</div>
-  <div class="ln"><span class="p">swati@portfolio:~$</span> git log --merged | wc -l</div><div class="ln o"><span class="hl" id="termPR">174</span> merged pull requests</div>
+  <div class="ln"><span class="p">swati@portfolio:~$</span> git log --merged | wc -l</div><div class="ln o"><span class="hl" id="termPR">206</span> merged pull requests</div>
   <div class="ln"><span class="p">swati@portfolio:~$</span> echo $STATUS</div><div class="ln o">building cool things<span class="cursor"></span></div></div></div>`;
 const CTA=()=>`<div class="cta-band reveal"><h2>Have an opportunity <span class="grad">or an idea?</span></h2><p>I'm open to internships, full-stack roles and open-source collaboration.</p><div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap"><a class="btn btn-primary" href="#/contact"><i class="fas fa-paper-plane"></i> Get in touch</a><a class="btn btn-ghost" href="Resume.pdf" download><i class="fas fa-download"></i> Download Resume</a></div></div>`;
 
